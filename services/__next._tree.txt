@@ -1,4 +1,4 @@
-:HL["/portfolio/_next/static/chunks/3vbza_7l9dfq1.css","style"]
+:HL["/portfolio/_next/static/chunks/003wzi0xmezoz.css","style"]
 :HL["/portfolio/_next/static/chunks/433k3a9ffehoy.css","style"]
 :HL["/portfolio/_next/static/chunks/1h_qwnopsqx6f.css","style"]
 :HL["/portfolio/_next/static/media/3bfa6fcb10bd1dcd-s.p.0r-aug8-zqa75.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -11,4 +11,4 @@
 :HL["/portfolio/identite/lettres/maj-V.png","image"]
 :HL["/portfolio/identite/lettres/maj-I.png","image"]
 :HL["/portfolio/identite/lettres/maj-C.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"services","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"j6CU4i2OFixzhloRfpHOD"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"services","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"d4UXB4RmP5FCHzcNiNzyw"}

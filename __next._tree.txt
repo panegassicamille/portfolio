@@ -1,4 +1,4 @@
-:HL["/portfolio/_next/static/chunks/3vbza_7l9dfq1.css","style"]
+:HL["/portfolio/_next/static/chunks/003wzi0xmezoz.css","style"]
 :HL["/portfolio/_next/static/chunks/433k3a9ffehoy.css","style"]
 :HL["/portfolio/_next/static/chunks/1h_qwnopsqx6f.css","style"]
 :HL["/portfolio/_next/static/media/3bfa6fcb10bd1dcd-s.p.0r-aug8-zqa75.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 :HL["/portfolio/fonts/poppins-500.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/fonts/poppins-700.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/optim/couvertures/sparkle-lounges-portrait-800.webp","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/portfolio/optim/couvertures/sparkle-lounges-portrait-640.avif 640w, /portfolio/optim/couvertures/sparkle-lounges-portrait-800.avif 800w, /portfolio/optim/couvertures/sparkle-lounges-portrait-900.avif 900w","imageSizes":"(min-width: 1024px) calc(33.3vw - 35px), (min-width: 640px) calc(50vw - 46px), calc(100vw - 40px)"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"j6CU4i2OFixzhloRfpHOD"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"d4UXB4RmP5FCHzcNiNzyw"}
