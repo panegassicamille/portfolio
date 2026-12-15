@@ -1,10 +1,10 @@
-:HL["/portfolio/_next/static/chunks/003wzi0xmezoz.css","style"]
+:HL["/portfolio/_next/static/chunks/346fpwjr-w_8q.css","style"]
 :HL["/portfolio/_next/static/chunks/433k3a9ffehoy.css","style"]
 :HL["/portfolio/_next/static/chunks/1h_qwnopsqx6f.css","style"]
 :HL["/portfolio/_next/static/media/3bfa6fcb10bd1dcd-s.p.0r-aug8-zqa75.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/portfolio/_next/static/chunks/3vigj92yes2pl.css","style"]
+:HL["/portfolio/_next/static/chunks/0c5znoun3lo3d.css","style"]
 :HL["/portfolio/fonts/poppins-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/fonts/poppins-500.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/fonts/poppins-700.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/optim/couvertures/l-heure-chaude-entiere-1024.webp","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/portfolio/optim/couvertures/l-heure-chaude-entiere-640.avif 640w, /portfolio/optim/couvertures/l-heure-chaude-entiere-1024.avif 1024w, /portfolio/optim/couvertures/l-heure-chaude-entiere-1600.avif 1600w, /portfolio/optim/couvertures/l-heure-chaude-entiere-2000.avif 2000w","imageSizes":"(min-width: 1024px) 56vw, 100vw"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"projets","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"l-heure-chaude","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"d4UXB4RmP5FCHzcNiNzyw"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"projets","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"l-heure-chaude","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"ALNq5xaxoj07ApNPIUjg5"}
