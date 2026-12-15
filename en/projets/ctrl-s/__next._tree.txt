@@ -2,9 +2,9 @@
 :HL["/portfolio/_next/static/chunks/433k3a9ffehoy.css","style"]
 :HL["/portfolio/_next/static/chunks/44gda75ewaorg.css","style"]
 :HL["/portfolio/_next/static/media/3bfa6fcb10bd1dcd-s.p.0r-aug8-zqa75.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/portfolio/_next/static/chunks/0c5znoun3lo3d.css","style"]
+:HL["/portfolio/_next/static/chunks/17-fqyams2mvi.css","style"]
 :HL["/portfolio/fonts/poppins-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/fonts/poppins-500.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/fonts/poppins-700.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/optim/couvertures/ctrl-s-entiere-1024.webp","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/portfolio/optim/couvertures/ctrl-s-entiere-640.avif 640w, /portfolio/optim/couvertures/ctrl-s-entiere-1024.avif 1024w, /portfolio/optim/couvertures/ctrl-s-entiere-1254.avif 1254w","imageSizes":"(min-width: 1024px) 56vw, 100vw"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"lang","param":{"type":"d","key":"en","siblings":["a-propos","contact","fleches","projets","services"]},"prefetchHints":4192,"slots":{"children":{"name":"projets","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"ctrl-s","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"GxWRuP_p-mqa4-XjUoWuU"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"lang","param":{"type":"d","key":"en","siblings":["a-propos","contact","fleches","projets","services"]},"prefetchHints":4192,"slots":{"children":{"name":"projets","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"ctrl-s","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"dutn5OwY9zvB5eB0qvteE"}
